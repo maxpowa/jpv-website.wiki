@@ -1,1 +1,1 @@
-Welcome to the jpv-website wiki!
+Looking for the API docs? They are [here](https://github.com/maxpowa/jpv-website/wiki/API-Documentation).
