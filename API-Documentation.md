@@ -44,19 +44,19 @@ Retrieve JSON metadata from song's id3 tags
 ###### Response
 ````
 {
-  "filename":"/jpop/ALTIMA%20-%20Burst%20the%20Gravity.mp3",
-  "md5":"36eff6c6d62efb387051e25e61b1d4dc",
-  "bitrate":"192017.23054833",
-  "size":"6440847",
-  "bitrate_mode":"vbr",
-  "album":"ALTIMA - Burst the Gravity - Single",
-  "album_artist":"ALTIMA",
-  "artist":"ALTIMA",
-  "genre":"JPop",
-  "title":"Burst the Gravity",
-  "length":"4:27",
-  "status":"200",
-  "message":"request successful"
+  "hash": "bfab61950ab474118e5fd7e5073a9a27",
+  "filename": "jpop\/4to6 - Watashi no tokei wa gyaku kaiten!.mp3",
+  "bitrate": "320000",
+  "size": "12139738",
+  "bitrate_mode": "cbr",
+  "album": "Watashi no tokei wa gyaku kaiten!",
+  "album_artist": "4to6",
+  "artist": "4to6",
+  "genre": "JPop",
+  "genre_folder": "jpop",
+  "title": "Watashi no tokei wa gyaku kaiten!",
+  "length": "4:59",
+  "href": "jpop\/4to6%20-%20Watashi%20no%20tokei%20wa%20gyaku%20kaiten%21.mp3"
 }
 ````
 
@@ -76,24 +76,57 @@ Retrieve a list of songs that match the given genre
     GET /list/nightcore
 ###### Response
 ````
-{
-  "status":"200", 
-  "message": "[
-    {
-      "filename":"\/nightcore\/Getter%20Jaani%20-%20Rockefeller%20Street%20%28Nightcore%29.mp3",
-      "md5":"534baf901f4b07585ebe57beac550f40",
-      "bitrate":"192000",
-      "size":"3518592",
-      "bitrate_mode":"cbr",
-      "album":"","album_artist":"Getter Jaani",
-      "artist":"Getter Jaani",
-      "genre":"nightcore",
-      "title":"Rockefeller Street (Nightcore)",
-      "length":"2:27",
-      "status":"200",
-      "message":"request successful"
-    },
-    ...
-  ]"
-}
+[
+  {
+    "hash": "bfab61950ab474118e5fd7e5073a9a27",
+    "filename": "\/jpop\/4to6 - Watashi no tokei wa gyaku kaiten!.mp3",
+    "bitrate": "320000",
+    "size": "12139738",
+    "bitrate_mode": "cbr",
+    "album": "Watashi no tokei wa gyaku kaiten!",
+    "album_artist": "4to6",
+    "artist": "4to6",
+    "genre": "JPop",
+    "genre_folder": "jpop",
+    "title": "Watashi no tokei wa gyaku kaiten!",
+    "length": "4:59",
+    "href": "jpop\/4to6%20-%20Watashi%20no%20tokei%20wa%20gyaku%20kaiten%21.mp3"
+  },
+  ...
+]
+````
+
+## Search
+
+### /search/
+
+##### Overview
+Retrieve a list of songs that match the given genre
+
+###### URL
+    /search/<query>
+###### Parameters
+- `<query>` - Search query **(required)**.
+
+###### Example
+    GET /search/magic%20hour
+###### Response
+````
+[
+  {
+    "hash": "c7b57e800dca596d76bf2a57614b8d59",
+    "filename": "\/jpop\/AKINO ft. bless4 - EXTRA MAGIC HOUR.mp3",
+    "bitrate": "320000",
+    "size": "10257609",
+    "bitrate_mode": "cbr",
+    "album": "EXTRA MAGIC HOUR (Single)",
+    "album_artist": "AKINO ft. bless4",
+    "artist": "AKINO ft. bless4",
+    "genre": "JPop",
+    "genre_folder": "jpop",
+    "title": "EXTRA MAGIC HOUR",
+    "length": "4:15",
+    "href": "jpop\/AKINO%20ft.%20bless4%20-%20EXTRA%20MAGIC%20HOUR.mp3"
+  }
+]
 ````
